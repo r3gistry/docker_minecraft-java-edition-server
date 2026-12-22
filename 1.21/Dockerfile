@@ -4,7 +4,7 @@ LABEL maintainer="R3GISTRY"
 LABEL description="Minecraft-Java-Edition-Server in Docker."
 
 ADD \
-https://piston-data.mojang.com/v1/objects/11e54c2081420a4d49db3007e66c80a22579ff2a/server.jar \
+https://piston-data.mojang.com/v1/objects/95495a7f485eedd84ce928cef5e223b757d2f764/server.jar \
 /usr/local/minecraft-java-edition-server/minecraft-java-edition-server.jar
 
 VOLUME ["/mnt/minecraft-java-edition-server/"]
